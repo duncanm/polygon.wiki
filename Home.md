@@ -11,7 +11,7 @@
 ## Version History
 
 ### V0.9 
-* Release Date: 10 December 2016**
+* Release Date: 10 December 2016
 * Release reason:** Dev version - working
 * Release Link** http://fleetmap.com.au/polygon/0.9/index.html
 
