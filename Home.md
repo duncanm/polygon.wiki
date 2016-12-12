@@ -19,20 +19,15 @@
 
 
 ### 1.0 
-12 December 2016 
+* 12 December 2016 
 * Release Reason Initial Release *
+* http://fleetmap.com.au/polygon/1.0/index.html
 
 
-http://fleetmap.com.au/polygon/1.0/index.html
+ 
 
 
 
-
-Libraries Used
-Library Name
-Function
-URL
-Version used
 Proj4
 Coordinate system conversion (Latitude Longitude to Lambert Conformal Conic)
 http://trac.osgeo.org/proj/
