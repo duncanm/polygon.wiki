@@ -1,11 +1,11 @@
-Release Notes - SACAD Polygon Generator
+# **SACAD Polygon Generator**
+
+**Provided and maintained by**: Duncan Margetts, SA Ambulance Service
+**Contact email:** polygon@duncanmargetts.com
+**Latest version URL**: http://fleetmap.com.au/polygon
+**Latest version number**: 1.0
 
 
-Provided and maintained by: Duncan Margetts, SA Ambulance Service
-Contact email: polygon@duncanmargetts.com
-Latest version URL: http://fleetmap.com.au/polygon
-Latest version number: 1.0
-Github 
 
 
 Version History
