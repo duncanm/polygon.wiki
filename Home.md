@@ -6,7 +6,7 @@
 
 **Latest version URL**: http://fleetmap.com.au/polygon
 
-**Latest version number**: 1.0
+**Latest version number**: 1.1
 
 ## Version History
 
