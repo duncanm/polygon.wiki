@@ -11,7 +11,7 @@
 ## Version History
 
 ### V1.1 
-* Release Date: 12 December 2016 
+* Release Date: 13 December 2016 
 * Release Reason: UI Tweaks
 * Release Link: http://fleetmap.com.au/polygon/1.1/index.html
 
