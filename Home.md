@@ -38,4 +38,7 @@
 
 
 
-
+### JQuery
+* Reason: Aint nobody got time to walk the DOM
+* Link: https://jquery.com/
+* Version: 1.4.2
