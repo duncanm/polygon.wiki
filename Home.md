@@ -8,7 +8,7 @@
 
 **Latest version number**: 1.0
 
-# Version History
+## Version History
 
 **0.9 10 December 2016**
 **Release reason:** Dev version - working
