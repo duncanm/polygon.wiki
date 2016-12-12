@@ -24,16 +24,17 @@
 
  
 
+## Code Credits
 
+### Proj4
+* Reason: Coordinate system conversion (Latitude Longitude to Lambert Conformal Conic)
+* Link: http://trac.osgeo.org/proj/
+* Verison: 4.9.3
 
-Proj4
-Coordinate system conversion (Latitude Longitude to Lambert Conformal Conic)
-http://trac.osgeo.org/proj/
-4.9.3
-Polygon Shape Creator
-Polygon drawing
-https://www.startutorial.com/articles/view/google-map-api-v3-polygon-shape-creator
-1.0
+### Polygon Shape Creator
+* Reason: Polygon drawing
+* Link: https://www.startutorial.com/articles/view/google-map-api-v3-polygon-shape-creator
+* Version: 1.0
 
 
 
