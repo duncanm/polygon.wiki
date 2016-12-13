@@ -10,6 +10,12 @@
 
 ## Version History
 
+### V1.2 
+* Release Date: 13 December 2016 
+* Release Reason: Added Current Position indicator and CTRL-C/B for copying Current and Polygon to clipboard
+* Release Link: http://fleetmap.com.au/polygon/1.1/index.html
+
+
 ### V1.1 
 * Release Date: 13 December 2016 
 * Release Reason: UI Tweaks
