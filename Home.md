@@ -10,6 +10,12 @@
 
 ## Version History
 
+### V1.4 
+* Release Date: 25 February 2017 
+* Release Reason: Turned off Points of Interest on map
+* Release Link: http://fleetmap.com.au/polygon/1.4/index.html
+
+
 ### V1.3 
 * Release Date: 23 February 2017 
 * Release Reason: Added function visualise polygon
