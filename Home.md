@@ -6,9 +6,15 @@
 
 **Latest version URL**: http://fleetmap.com.au/polygon
 
-**Latest version number**: 1.2
+**Latest version number**: 1.3
 
 ## Version History
+
+### V1.3 
+* Release Date: 23 February 2017 
+* Release Reason: Added function visualise polygon
+* Release Link: http://fleetmap.com.au/polygon/1.3/index.html
+
 
 ### V1.2 
 * Release Date: 13 December 2016 
